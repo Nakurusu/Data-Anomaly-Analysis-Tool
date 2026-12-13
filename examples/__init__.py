@@ -1,1 +1,1 @@
-# Examples directory — quick-start scripts for the Evidence-Grounded Investigation Agent project.
+# Examples directory — quick-start scripts for the Data Anomaly Analysis Tool project.

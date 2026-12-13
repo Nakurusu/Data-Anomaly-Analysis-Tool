@@ -2,13 +2,13 @@ import type { Translations } from "./translations";
 
 const zh: Translations = {
   common: {
-    appName: "Evidence-Grounded Agent",
+    appName: "Data Anomaly Analysis Tool",
     languageLabel: "语言",
     themeLabel: "主题",
   },
 
   home: {
-    heading: "Evidence-Grounded Investigation Agent",
+    heading: "Data Anomaly Analysis Tool",
     subtitle:
       "上传 CSV 文件，获取 AI 驱动的调查报告——包含信号检测、证据验证、假设检验和可执行的后续步骤。这不是仪表盘，这是一个调查者。",
     cta: "开始调查",

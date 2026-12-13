@@ -2,13 +2,13 @@ import type { Translations } from "./translations";
 
 const en: Translations = {
   common: {
-    appName: "Evidence-Grounded Agent",
+    appName: "Data Anomaly Analysis Tool",
     languageLabel: "Language",
     themeLabel: "Theme",
   },
 
   home: {
-    heading: "Evidence-Grounded Investigation Agent",
+    heading: "Data Anomaly Analysis Tool",
     subtitle:
       "Drop in a CSV. Get back an AI-powered investigation report — with signals, evidence, hypotheses, and actionable next steps. Not a dashboard. An investigator.",
     cta: "Start an investigation",

@@ -1,5 +1,25 @@
 # Changelog
 
+## 2026-12-13
+
+### Changed
+
+- Project renamed: **Evidence-Grounded Investigation Agent** → **Data Anomaly Analysis Tool**.
+- Repository renamed to `Nakurusu/Data-Anomaly-Analysis-Tool`. GitHub keeps a redirect from the old URL, so existing links still resolve.
+- Updated the name in `README.md`, `CLAUDE.md`, `docs/decisions.md`, `frontend/README.md`, the frontend `<title>` and i18n `appName` / `home.heading` strings, the CLI example header, and the docstrings / comments of the examples and test fixtures.
+- Frontend header short label `EGIA` → `DAAT`; the mobile abbreviation now tracks the new name.
+
+### Tests
+
+- `python -m pytest tests/ -q` → `210 passed`
+
+### Notes
+
+- The new name describes what the tool does (detecting anomalies in data and analysing their possible causes). The previous name described the internal design.
+- Prose that describes behaviour keeps the word "investigation": the pipeline is still an investigation pipeline and the reports are still investigation reports. Only the product name changed.
+- The theme preference storage key in `frontend/src/hooks/useTheme.tsx` (`ida-theme`) was deliberately left unchanged; renaming it would reset the saved theme preference.
+- No code, pipeline, schema or test behaviour changed.
+
 ## 2026-10-23
 
 ### Changed

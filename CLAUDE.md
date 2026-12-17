@@ -1,10 +1,10 @@
 # CLAUDE.md
 
-# Evidence-Grounded Investigation Agent
+# Data Anomaly Analysis Tool
 
 ## Overview
 
-Evidence-Grounded Investigation Agent is an AI-powered investigation engine for structured datasets.
+Data Anomaly Analysis Tool is an AI-powered investigation engine for structured datasets.
 
 The goal is **not** to build another AutoEDA tool, BI dashboard, or visualization platform.
 
